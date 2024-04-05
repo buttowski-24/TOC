@@ -63,7 +63,7 @@ for (var i = 0; i < tocEntries.length; i++) {
             exit(0)
         }
         count = i+1;
-        tocEntriesPstyles.push(count+'. '+tocEntries[i].paragraphs[0].appliedParagraphStyle.name+' -'+tocEntries[i].paragraphs[0].contents);
+        tocEntriesPstyles.push(tocEntries[i].paragraphs[0].appliedParagraphStyle.name);
 
     }
 }
@@ -205,8 +205,6 @@ if (leftBehind.length > 0) {
             eachentry = eachentry.replace(/  /g, " ")
             eachentry = eachentry.replace(/\s?000\r?/g, "");
 
-            $.writeln(myFoundItems[p].paragraphs[0].contents);
-
             CrossSource = myDoc.crossReferenceSources.add(myFoundItems[p].paragraphs[0].insertionPoints[-2], xRefForm);
             var foundDests2 = []
 
@@ -259,8 +257,6 @@ if(lostentry.length > 0){
 }
 
 mylogref.close()
-
-alert(lostentry.length)
 
 if(lostentry.length == entriesLen){
     alert("NO Cross reference was added.\rPlease check the styles and Crosscheck with 'TOC' entries and 'Interior text'.")
