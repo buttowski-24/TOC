@@ -13,6 +13,7 @@ var CrossSource;
 var CrossRefDest;
 var leftBehind = []
 var lostentry = []
+var failedEntries = []
 // var fails = []
 var count = 0;
 var myAPath = app.activeDocument.filePath;
