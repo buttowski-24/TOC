@@ -187,7 +187,7 @@ app.changeGrepPreferences = NothingEnum.nothing;
 app.findGrepPreferences.findWhat = "(?<=\\t)000 - ";
 app.changeGrepPreferences.changeTo = "";
 var myFoundItems = myDoc.changeGrep();
-// alert(leftBehind.length);
+
 if (leftBehind.length > 0) {
     app.findTextPreferences = NothingEnum.nothing;
     app.changeTextPreferences = NothingEnum.nothing;
@@ -211,8 +211,6 @@ if (leftBehind.length > 0) {
             var w = new Window('dialog{text:" Select Style for: ' + lastStyleName + ' (multi select)", alignChildren: "fill"}')
             var picked = type_ahead1(myPstyles);
 
-            // alert(lastStyleName)
-            // alert(eachentry)
             app.findTextPreferences = NothingEnum.nothing;
             app.changeTextPreferences = NothingEnum.nothing;
             app.findTextPreferences.appliedParagraphStyle = myDoc.paragraphStyles.item(String(picked[0]))
